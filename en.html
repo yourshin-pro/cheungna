@@ -59,14 +59,14 @@ nav a:not(.btn){position:relative;padding:8px 0}nav a:not(.btn):after{content:""
 .hero{position:relative;min-height:660px;color:#f8f5ee;background:#18271f;overflow:hidden;display:flex;align-items:flex-end}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;filter:saturate(1.1)}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,22,17,.92) 0%,rgba(13,22,17,.55) 38%,rgba(13,22,17,.05) 70%),linear-gradient(90deg,rgba(13,22,17,.55),transparent 60%)}
-.hero-in{position:relative;z-index:2;padding:0 0 90px}
+.hero-in{position:relative;z-index:2;padding:0 20px 90px}.hero .eyebrow{text-shadow:0 1px 8px #000c}
 .hero h1{font:600 clamp(38px,5vw,68px)/1.2 var(--serif);letter-spacing:-2px;margin:0 0 18px;text-shadow:0 2px 20px #0006}
 .hero p{font-size:17px;line-height:1.85;color:#ece8dd;margin-bottom:28px;max-width:32em}
 .acts{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
 .tlink{border-bottom:1px solid #b0b4a8;padding:10px 0;font-size:15px}
 .seal{position:absolute;z-index:2;right:6%;top:40px;color:#f9ebda;border:1.5px solid #e7cbbb;transform:rotate(5deg);padding:10px 12px;font:24px/1.2 var(--serif);background:#82322495;writing-mode:vertical-rl}
 .hfoot{position:absolute;z-index:2;bottom:22px;left:0;right:0;display:flex;justify-content:space-between;gap:16px;color:#deded2;font-size:13px;flex-wrap:wrap}
-@media(max-width:700px){.hero{min-height:600px}.hero>img{object-position:28% 30%;height:62%}.hero:after{background:linear-gradient(0deg,#121d17 42%,rgba(13,22,17,.1) 75%)}.seal{font-size:18px;top:20px}.hfoot span:last-child{display:none}}
+@media(max-width:700px){.hero-in>img{display:none}.hero .seal{display:none}.hero-in{padding-bottom:64px}.hero{min-height:600px}.hero>img{object-position:28% 30%;height:62%}.hero:after{background:linear-gradient(0deg,#121d17 48%,rgba(13,22,17,.25) 80%)}.seal{font-size:18px;top:20px}.hfoot span:last-child{display:none}}
 </style>
 <section class="hero" id="top">
   <img src="img/a1.jpg" alt="Meter-long braised hairtail bubbling in a long pan with shrimp, onion and chili" fetchpriority="high">
@@ -75,7 +75,7 @@ nav a:not(.btn){position:relative;padding:8px 0}nav a:not(.btn):after{content:""
     <img src="img/logo-light.png" alt="" style="width:clamp(170px,20vw,240px);margin-bottom:22px;filter:drop-shadow(0 2px 12px #0008)">
     <p class="eyebrow" style="color:#e6c9a0">Featured on Korean TV · Korean restaurant in Panglao, Bohol</p>
     <h1>The Korean restaurant<br>celebrities pick in Bohol</h1>
-    <p>A meter-long braised hairtail that runs the length of the table, sizzling Korean BBQ, crispy Korean fried chicken and hearty spicy stews. Real Korean food to share with family and friends.</p>
+    <p>A meter-long braised hairtail that runs the length of the table, sizzling Korean BBQ, crispy Korean fried chicken and spicy stews, in portions made for sharing with family and friends.</p>
     <div class="acts"><a class="btn" href="#reserve">Make a reservation →</a><a class="tlink" href="#menu">See the full menu ↓</a></div>
   </div>
   <div class="wrap hfoot"><span>Panglao, Bohol, Philippines</span><span>Menu in Korean · English · Chinese</span></div>
@@ -117,7 +117,7 @@ nav a:not(.btn){position:relative;padding:8px 0}nav a:not(.btn):after{content:""
       <div>
         <p class="eyebrow">Celebrity Pick</p>
         <h2>The Korean spot<br>celebrities <em>pick</em> in Bohol</h2>
-        <p>TV crews, actors and entertainers, MMA fighters and YouTubers have all stopped by CHEUNGNA as their Korean table in Bohol. Here are the autographs and notes they left behind.</p>
+        <p>TV crews, actors and entertainers, MMA fighters and YouTubers have eaten at CHEUNGNA while staying in Bohol. Below are the autographs and notes they left.</p>
         <div class="tv">
           <img src="img/v/tv.jpg" alt="CHEUNGNA shown on a Korean TV travel show" loading="lazy">
           <div><b>Korean TV show <span lang="ko">‘여행설계자들’</span></b><span>Featured as the cast’s “first meal in Bohol”</span></div>
@@ -158,8 +158,8 @@ nav a:not(.btn){position:relative;padding:8px 0}nav a:not(.btn):after{content:""
   <div class="wrap sig">
     <div class="sig-copy">
       <p class="eyebrow">Signature · A-1</p>
-      <h2>End to end of the table:<br>Meter Galchi</h2>
-      <p>A whole hairtail fish laid out full length with shrimp, squid, potato and onion, braised in a spicy Korean sauce. It keeps bubbling on a burner at your table — CHEUNGNA’s signature dish to share.</p>
+      <h2>Meter Galchi, a whole hairtail<br>as long as the table</h2>
+      <p>A whole hairtail fish laid out full length with shrimp, squid, potato and onion, braised in a spicy Korean sauce. It keeps simmering on a burner at your table while you share it.</p>
       <div class="points"><div><b>Whole fish</b>meter-long hairtail</div><div><b>Seafood</b>shrimp · squid</div><div><b>Tableside</b>simmered on a burner</div></div>
       <div class="price"><span>Meter Galchi</span><b>₱2,500</b><small>Big pan</small></div>
       <a class="btn" href="#reserve">Reserve Meter Galchi</a>
@@ -181,7 +181,7 @@ nav a:not(.btn){position:relative;padding:8px 0}nav a:not(.btn):after{content:""
 #menu{padding-top:10px}
 .shead{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:22px;flex-wrap:wrap}.shead h2{margin:0}.shead p{color:var(--muted);margin:0;max-width:30em}
 .tabs{display:flex;gap:24px;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:22px;scrollbar-width:none;position:sticky;top:74px;background:var(--paper);z-index:5}
-.tabs button{border:0;border-bottom:2px solid transparent;background:none;white-space:nowrap;padding:12px 0;min-height:48px;font-size:16px;font-weight:600;color:var(--muted)}
+.tabs button{flex:none;border:0;border-bottom:2px solid transparent;background:none;white-space:nowrap;padding:12px 0;min-height:48px;font-size:16px;font-weight:600;color:var(--muted)}
 .tabs button[aria-selected=true]{color:var(--ink);border-color:var(--red)}
 .mnote{background:var(--card);border-left:3px solid var(--red);padding:10px 14px;font-size:14px;color:var(--muted);margin-bottom:20px}
 .mnote:empty{display:none}
@@ -201,7 +201,7 @@ nav a:not(.btn){position:relative;padding:8px 0}nav a:not(.btn):after{content:""
 </style>
 <section class="sec" id="menu">
   <div class="wrap">
-    <div class="shead"><div><p class="eyebrow">Menu</p><h2>A full Korean table</h2></div><p>Mains, Korean BBQ, chicken, snacks, noodles and rice dishes. Prices in Philippine pesos (₱).</p></div>
+    <div class="shead"><div><p class="eyebrow">Menu</p><h2>Menu and prices</h2></div><p>Mains, Korean BBQ, chicken, snacks, noodles and rice dishes. Prices in Philippine pesos (₱).</p></div>
     <div class="tabs" role="tablist" id="tabs"></div>
     <p class="mnote" id="mnote"></p>
     <div id="grid" role="tabpanel"></div>
@@ -219,11 +219,11 @@ nav a:not(.btn){position:relative;padding:8px 0}nav a:not(.btn):after{content:""
   <div class="wrap">
     <div>
       <p class="eyebrow">Hashtag event</p>
-      <h2 style="margin-bottom:8px">Post it,<br>drink on us</h2>
+      <h2 style="margin-bottom:8px">Post a photo,<br>get a free drink</h2>
       <div class="tags"><span lang="ko">#보홀 #백년청라</span><span>#bohol #cheungna</span></div>
       <p style="color:var(--muted);margin:0">Post a photo of the restaurant or your food on social media with the hashtag, and get one free drink per person.</p>
     </div>
-    <div><big>1 free drink</big><p class="note" style="margin-top:10px">Per person — just show your post to our staff.</p></div>
+    <div><big>1 free drink</big><p class="note" style="margin-top:10px">Per person. Show your post to our staff.</p></div>
   </div>
 </section>
 
