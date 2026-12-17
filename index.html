@@ -7,6 +7,8 @@
 <title>백년청라 | 보홀에서 만나는 한국의 맛</title>
 <meta name="claude:search" content="보홀 팡라오의 한식당 백년청라(CHEUNGNA) 웹사이트. 미터갈치조림, 고기구이, 치킨, 찌개와 면 메뉴를 사진과 페소 가격으로 탭별로 둘러보고, 60석 매장 사진, 연예인·방송 방문 사진과 사인 보드, 찾아오는 길, 예약 문의 양식을 볼 수 있다. 짙은 초록과 한지색 바탕에 붉은 도장이 어우러진 한식 레스토랑 홈페이지.">
 <meta name="description" content="보홀 팡라오 백년청라. 미터갈치조림부터 한국식 고기구이, 치킨, 찌개까지. 단체 60석, 가족과 단체를 위한 한식 한 상.">
+<link rel="alternate" hreflang="ko" href="https://cheungna.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://cheungna.vercel.app/en.html">
 <link rel="icon" href="img/icon.png" type="image/png">
 <link rel="apple-touch-icon" href="img/icon.png">
 <meta property="og:image" content="https://cheungna.vercel.app/img/a1.jpg"><meta property="og:title" content="백년청라 | 연예인도 Pick 한 보홀 단골 한식 맛집">
@@ -37,13 +39,14 @@ header{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1p
 .brand img{height:56px;width:auto}.brand .lt{display:none}:root[data-theme=dark] .brand .dk{display:none}:root[data-theme=dark] .brand .lt{display:block}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .brand .dk{display:none}:root:not([data-theme=light]) .brand .lt{display:block}}@media(max-width:600px){.brand img{height:46px}}
 nav{display:flex;align-items:center;gap:30px;font-size:15px;font-weight:550}
 nav a:not(.btn){position:relative;padding:8px 0}nav a:not(.btn):after{content:"";position:absolute;height:1px;background:var(--red);bottom:2px;left:0;width:0;transition:width .2s}nav a:not(.btn):hover:after{width:100%}
-.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:none;font-size:20px}
+.lang{border:1px solid var(--line);padding:8px 14px;min-height:40px;display:inline-flex;align-items:center;font-size:14px;font-weight:600;order:3}.hd>nav{margin-left:auto}.burger{order:4}@media(max-width:860px){.lang{margin-left:auto}}.lang:hover{border-color:var(--red);color:var(--red)}.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:none;font-size:20px}
 @media(max-width:860px){.topline span:last-child{display:none}.burger{display:block}nav{display:none;position:absolute;top:74px;left:0;right:0;background:var(--paper);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px;border-bottom:1px solid var(--line)}nav.open{display:flex}nav a:not(.btn){padding:14px 0;border-bottom:1px solid var(--line)}nav .btn{margin-top:14px}}
 </style>
 <div class="topline"><span>PANGLAO · BOHOL · KOREAN RESTAURANT</span><span>연예인도 Pick 한 보홀 단골 맛집 · 단체 60석</span></div>
 <header>
   <div class="wrap hd">
     <a class="brand" href="#top" aria-label="백년청라 CHEUNGNA 홈"><img class="dk" src="img/logo.png" alt="백년청라 CHEUNGNA"><img class="lt" src="img/logo-light.png" alt="백년청라 CHEUNGNA"></a>
+    <a class="lang" href="en.html" lang="en" hreflang="en">EN</a>
     <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false">☰</button>
     <nav id="nav">
       <a href="#pick">연예인 Pick</a><a href="#signature">시그니처</a><a href="#menu">메뉴</a><a href="#space">공간</a><a href="#visit">오시는 길</a>
