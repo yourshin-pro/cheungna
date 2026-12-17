@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#203c30">
+<title>백년청라 | 보홀에서 만나는 한국의 맛</title>
+<meta name="claude:search" content="보홀 팡라오의 한식당 백년청라(CHEUNGNA) 웹사이트. 미터갈치조림, 고기구이, 치킨, 찌개와 면 메뉴를 사진과 페소 가격으로 탭별로 둘러보고, 60석 매장 사진, 연예인·방송 방문 사진과 사인 보드, 찾아오는 길, 예약 문의 양식을 볼 수 있다. 짙은 초록과 한지색 바탕에 붉은 도장이 어우러진 한식 레스토랑 홈페이지.">
+<meta name="description" content="보홀 팡라오 백년청라. 미터갈치조림부터 한국식 고기구이, 치킨, 찌개까지. 단체 60석, 가족과 단체를 위한 한식 한 상.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#f8f5ee,#16211b);--card:light-dark(#fffdf7,#1d2a23);--ink:light-dark(#25372e,#ece8dd);--green:#203c30;--red:light-dark(#a03b2c,#d0644f);--line:light-dark(#dcded3,#2f3d35);--muted:light-dark(#6a736a,#a9b0a6);--serif:"Noto Serif KR","Nanum Myeongjo",serif;--sans:"Pretendard","Noto Sans KR",-apple-system,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 var(--sans);word-break:keep-all;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+h1,h2,h3,p{margin-top:0}h2{font:650 clamp(28px,3.4vw,44px)/1.3 var(--serif);letter-spacing:-1.2px;margin-bottom:20px}
+:focus-visible{outline:3px solid #bd714b;outline-offset:4px}
+.wrap{max-width:1240px;margin:auto;padding:0 20px}.eyebrow{font-size:13px;font-weight:600;color:var(--red);margin-bottom:14px}.note{font-size:13px;color:var(--muted)}
+.btn{border:1px solid var(--red);background:var(--red);color:#fffaf2;min-height:48px;padding:12px 26px;display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:600;transition:background .2s,transform .2s}.btn:hover{background:#842d22;transform:translateY(-2px)}
+.sec{padding:92px 0}@media(max-width:900px){.sec{padding:68px 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.topline{background:var(--green);color:#f4f1e6;font-size:12px;display:flex;justify-content:space-between;gap:12px;padding:7px 5.5%}
+header{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
+.hd{height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand b{font:700 24px/1 var(--serif);letter-spacing:-1px}.brand small{display:block;font-size:11px;color:var(--muted);letter-spacing:1px;margin-top:4px}
+nav{display:flex;align-items:center;gap:30px;font-size:15px;font-weight:550}
+nav a:not(.btn){position:relative;padding:8px 0}nav a:not(.btn):after{content:"";position:absolute;height:1px;background:var(--red);bottom:2px;left:0;width:0;transition:width .2s}nav a:not(.btn):hover:after{width:100%}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:none;font-size:20px}
+@media(max-width:860px){.topline span:last-child{display:none}.burger{display:block}nav{display:none;position:absolute;top:74px;left:0;right:0;background:var(--paper);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px;border-bottom:1px solid var(--line)}nav.open{display:flex}nav a:not(.btn){padding:14px 0;border-bottom:1px solid var(--line)}nav .btn{margin-top:14px}}
+</style>
+<div class="topline"><span>PANGLAO · BOHOL · KOREAN RESTAURANT</span><span>연예인도 Pick 한 보홀 단골 맛집 · 단체 60석</span></div>
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#top" aria-label="백년청라 홈">
+      <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><rect x="2" y="2" width="38" height="38" fill="#a03b2c" transform="rotate(-4 21 21)"/><text x="21" y="28" text-anchor="middle" font-family="Noto Serif KR,serif" font-size="19" font-weight="700" fill="#f5e7d5">百</text></svg>
+      <span><b>백년청라</b><small>CHEUNGNA KOREAN RESTAURANT</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#pick">연예인 Pick</a><a href="#signature">시그니처</a><a href="#menu">메뉴</a><a href="#space">공간</a><a href="#visit">오시는 길</a>
+      <a class="btn" href="#reserve" style="min-height:44px;padding:9px 22px;font-size:14px">예약 문의</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;min-height:660px;color:#f8f5ee;background:#18271f;overflow:hidden;display:flex;align-items:flex-end}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;filter:saturate(1.1)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,22,17,.92) 0%,rgba(13,22,17,.55) 38%,rgba(13,22,17,.05) 70%),linear-gradient(90deg,rgba(13,22,17,.55),transparent 60%)}
+.hero-in{position:relative;z-index:2;padding:0 0 90px}
+.hero h1{font:600 clamp(38px,5vw,68px)/1.2 var(--serif);letter-spacing:-2px;margin:0 0 18px;text-shadow:0 2px 20px #0006}
+.hero p{font-size:17px;line-height:1.85;color:#ece8dd;margin-bottom:28px;max-width:32em}
+.acts{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.tlink{border-bottom:1px solid #b0b4a8;padding:10px 0;font-size:15px}
+.seal{position:absolute;z-index:2;right:6%;top:40px;color:#f9ebda;border:1.5px solid #e7cbbb;transform:rotate(5deg);padding:10px 12px;font:24px/1.2 var(--serif);background:#82322495;writing-mode:vertical-rl}
+.hfoot{position:absolute;z-index:2;bottom:22px;left:0;right:0;display:flex;justify-content:space-between;gap:16px;color:#deded2;font-size:13px;flex-wrap:wrap}
+@media(max-width:700px){.hero{min-height:600px}.hero>img{object-position:28% 30%;height:62%}.hero:after{background:linear-gradient(0deg,#121d17 42%,rgba(13,22,17,.1) 75%)}.seal{font-size:18px;top:20px}.hfoot span:last-child{display:none}}
+</style>
+<section class="hero" id="top">
+  <img src="img/a1.jpg" alt="길쭉한 팬 가득 끓고 있는 미터갈치조림, 새우·양파·고추가 올라가 있다" fetchpriority="high">
+  <span class="seal">미터갈치</span>
+  <div class="wrap hero-in">
+    <p class="eyebrow" style="color:#e6c9a0">방송 ‘여행설계자들’ 소개 · 보홀 팡라오 한식당</p>
+    <h1>연예인도 Pick 한<br>보홀 단골 한식 맛집</h1>
+    <p>테이블 끝까지 뻗은 미터갈치조림, 지글지글 고기구이, 바삭한 한국식 치킨과 얼큰한 찌개까지. 가족과 일행이 둘러앉아 든든하게 먹는 한식 한 상입니다.</p>
+    <div class="acts"><a class="btn" href="#reserve">예약 문의하기 →</a><a class="tlink" href="#menu">전체 메뉴 보기 ↓</a></div>
+  </div>
+  <div class="wrap hfoot"><span>Panglao, Bohol, Philippines</span><span>한국어 · English · 中文 메뉴</span></div>
+</section>
+
+<style>
+.strip{display:flex;justify-content:center;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:22px 5%;font-size:15px;row-gap:10px}
+.strip span{padding:0 40px;border-right:1px solid var(--line)}.strip span:last-child{border:0}.strip b{font-weight:700;color:var(--red);margin-right:6px}
+@media(max-width:700px){.strip{justify-content:flex-start}.strip span{padding:0;border:0;width:50%}}
+</style>
+<div class="strip"><span><b>60석</b>단체 연회 가능</span><span><b>TV 방송</b>여행설계자들 소개</span><span><b>연예인</b>단골 맛집</span><span><b>아기 의자</b>가족 손님 환영</span><span><b>예약·배달</b>문의 가능</span></div>
+
+<style>
+#pick{background:#15231b;color:#f4f1e6;overflow:hidden}
+#pick .eyebrow{color:#e6c9a0}
+.pk-top{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;margin-bottom:44px}
+.pk-top h2{font-size:clamp(32px,4.2vw,54px);line-height:1.2;margin-bottom:16px}.pk-top h2 em{font-style:normal;color:#f3c9a8}
+.pk-top>div>p{color:#cfd5c9;margin:0 0 22px;max-width:30em}
+.pk-lead{position:relative;margin:0}.pk-lead img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%}
+.pk-lead figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,#000c);font-size:14px}
+.tv{display:flex;gap:16px;align-items:center;background:#203c30;padding:12px;border:1px solid #3a5a4a}
+.tv img{width:150px;aspect-ratio:4/3;object-fit:cover;flex:none}.tv b{display:block;font:600 18px var(--serif)}.tv span{font-size:14px;color:#cfd5c9}
+.signs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:44px}
+.signs figure{margin:0;background:#f8f5ee;color:#25372e;padding:10px 10px 16px;transform:rotate(var(--r));box-shadow:0 10px 30px #0006;cursor:zoom-in}
+.signs img{width:100%;aspect-ratio:1;object-fit:cover}
+.signs figcaption{font:600 16px/1.45 var(--serif);margin-top:12px}.signs small{display:block;font:500 12px var(--sans);color:#6a736a;margin-top:4px}
+.wallhd{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:16px}.wallhd h3{font:600 22px var(--serif);margin:0}
+.wallhd button{width:46px;height:46px;border:1px solid #4d6a5b;background:none;color:#f4f1e6;font-size:18px}
+.wall{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
+.wall button{flex:none;width:min(260px,62vw);aspect-ratio:3/4;padding:0;border:0;background:#000;scroll-snap-align:start;cursor:zoom-in}
+.wall img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.wall button:hover img{transform:scale(1.04)}
+#lb{position:fixed;inset:0;z-index:50;background:#000e;display:none;align-items:center;justify-content:center;padding:20px}#lb.on{display:flex}
+#lb img{max-width:100%;max-height:88vh;object-fit:contain}#lb button{position:absolute;top:14px;right:14px;width:48px;height:48px;border:0;background:#fff2;color:#fff;font-size:24px}
+@media(max-width:900px){.pk-top{grid-template-columns:1fr;gap:28px}.signs{grid-template-columns:repeat(2,minmax(0,1fr))}.pk-lead img{aspect-ratio:4/4.4}}
+</style>
+<section class="sec" id="pick">
+  <div class="wrap">
+    <div class="pk-top">
+      <div>
+        <p class="eyebrow">Celebrity Pick</p>
+        <h2>연예인도 <em>Pick</em> 한<br>보홀 단골 한식 맛집</h2>
+        <p>방송 촬영팀, 배우와 방송인, 격투기 선수, 유튜버까지. 보홀에 오면 꼭 들르는 한식집으로 백년청라를 찾아 주셨어요. 직접 남기고 간 사인과 한마디를 소개합니다.</p>
+        <div class="tv">
+          <img src="img/v/tv.jpg" alt="방송 화면에 나온 백년청라 외관과 자막" loading="lazy">
+          <div><b>방송 ‘여행설계자들’</b><span>“보홀에서의 첫 식사” 식당으로 소개</span></div>
+        </div>
+      </div>
+      <figure class="pk-lead"><img src="img/v/group.jpg" alt="KOREAN RESTO 간판 앞에서 출연진과 사장님이 함께 찍은 단체 사진" loading="lazy"><figcaption>‘여행설계자들’ 출연진과 함께, 백년청라 앞에서</figcaption></figure>
+    </div>
+
+    <div class="signs" id="signs">
+      <figure style="--r:-2deg" data-src="img/v/sign1.jpg"><img src="img/v/sign1.jpg" alt="백년청라 보홀, 대한민국 최고의 맛집이라고 쓴 사인 종이" loading="lazy"><figcaption>“대한민국 최고의 맛집!”<small>직접 남긴 사인 보드</small></figcaption></figure>
+      <figure style="--r:1.5deg" data-src="img/v/sign2.jpg"><img src="img/v/sign2.jpg" alt="한국보다 더 맛있는 보홀 맛집이라고 쓴 사인 종이" loading="lazy"><figcaption>“한국보다 더 맛있는 보홀 맛집”<small>유튜브 채널 방문</small></figcaption></figure>
+      <figure style="--r:-1deg" data-src="img/v/sign3.jpg"><img src="img/v/sign3.jpg" alt="보홀 최고 맛집 강추라고 쓴 사인 종이와 사인한 글러브" loading="lazy"><figcaption>“보홀 최고 맛집! 강추!!”<small>사인 글러브와 함께</small></figcaption></figure>
+      <figure style="--r:2deg" data-src="img/v/sign4.jpg"><img src="img/v/sign4.jpg" alt="맛있게 잘 먹고 가요라고 쓴 사인 종이" loading="lazy"><figcaption>“맛있게 잘 먹고 가요”<small>To. 백년청라</small></figcaption></figure>
+    </div>
+
+    <div class="wallhd"><h3>백년청라를 다녀간 얼굴들</h3><div><button id="wl" aria-label="이전 사진">←</button> <button id="wr" aria-label="다음 사진">→</button></div></div>
+    <div class="wall" id="wall"></div>
+  </div>
+  <div id="lb" role="dialog" aria-label="사진 크게 보기"><img alt=""><button aria-label="닫기">✕</button></div>
+</section>
+
+<style>
+.sig{display:grid;grid-template-columns:.9fr 1.3fr;gap:60px;align-items:center}
+.sig-copy>p{line-height:2;color:var(--muted);margin-bottom:24px}
+.price{display:flex;align-items:baseline;gap:16px;font-size:18px;margin-bottom:22px;flex-wrap:wrap}.price b{font:700 32px var(--serif);color:var(--red)}.price small{font-size:14px;color:var(--muted)}
+.points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);margin-bottom:26px}
+.points div{padding:14px 10px 0 0;font-size:14px;color:var(--muted)}.points b{display:block;font:600 20px var(--serif);color:var(--ink)}
+.sig-photo{position:relative;padding-bottom:34px}
+.sig-photo .big{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:30% 50%}
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.minis figure{margin:0;position:relative}.minis img{width:100%;aspect-ratio:1;object-fit:cover}
+.minis figcaption{position:absolute;left:0;bottom:0;right:0;padding:18px 10px 8px;color:#fff;font-size:13px;font-weight:600;background:linear-gradient(transparent,#000a)}
+.plabel{font-family:var(--serif);position:absolute;bottom:0;left:0;font-size:15px;color:var(--muted)}
+.stamp{position:absolute;top:-18px;right:18px;width:70px;height:70px;background:var(--red);color:#f5e7d5;border:4px double #f5e7d5;display:grid;place-content:center;text-align:center;font:20px/1.1 var(--serif);transform:rotate(-6deg)}
+@media(max-width:900px){.sig{grid-template-columns:1fr;gap:40px}.sig-photo{order:-1}}
+</style>
+<section class="sec" id="signature">
+  <div class="wrap sig">
+    <div class="sig-copy">
+      <p class="eyebrow">시그니처 · A-1</p>
+      <h2>식탁 끝에서 끝까지,<br>미터갈치조림</h2>
+      <p>통갈치를 길게 통째로 올리고 새우, 오징어, 감자, 양파를 듬뿍 넣어 매콤한 양념에 졸였습니다. 테이블 위 버너에서 보글보글 끓이며 함께 나눠 먹는 백년청라의 대표 메뉴입니다.</p>
+      <div class="points"><div><b>통갈치</b>한 마리 그대로</div><div><b>해물 듬뿍</b>새우 · 오징어</div><div><b>테이블</b>버너에서 끓여 드림</div></div>
+      <div class="price"><span>미터갈치조림</span><b>₱2,500</b><small>Big pan</small></div>
+      <a class="btn" href="#reserve">미터갈치 예약하기</a>
+    </div>
+    <div class="sig-photo">
+      <span class="stamp">대표<br>메뉴</span>
+      <img class="big" src="img/a1.jpg" alt="미터갈치조림 가까이 본 모습" loading="lazy">
+      <div class="minis">
+        <figure><img src="img/a2.jpg" alt="갈치조림" loading="lazy"><figcaption>갈치조림 ₱800</figcaption></figure>
+        <figure><img src="img/a3.jpg" alt="갈치구이" loading="lazy"><figcaption>갈치구이 ₱400</figcaption></figure>
+        <figure><img src="img/a11.jpg" alt="문어숙회" loading="lazy"><figcaption>문어숙회 ₱700</figcaption></figure>
+      </div>
+      <span class="plabel">상 위에서 한 번 더 끓여 내는 미터갈치조림</span>
+    </div>
+  </div>
+</section>
+
+<style>
+#menu{padding-top:10px}
+.shead{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:22px;flex-wrap:wrap}.shead h2{margin:0}.shead p{color:var(--muted);margin:0;max-width:30em}
+.tabs{display:flex;gap:24px;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:22px;scrollbar-width:none;position:sticky;top:74px;background:var(--paper);z-index:5}
+.tabs button{border:0;border-bottom:2px solid transparent;background:none;white-space:nowrap;padding:12px 0;min-height:48px;font-size:16px;font-weight:600;color:var(--muted)}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--red)}
+.mnote{background:var(--card);border-left:3px solid var(--red);padding:10px 14px;font-size:14px;color:var(--muted);margin-bottom:20px}
+.mnote:empty{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.item{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
+.item .ph{position:relative;aspect-ratio:1/1;overflow:hidden;background:#2b1e15}
+.item .ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.item:hover .ph img{transform:scale(1.05)}
+.item .code{position:absolute;top:10px;left:10px;background:#203c30e0;color:#f4f1e6;font-size:12px;font-weight:600;padding:2px 8px}
+.item .best{position:absolute;top:10px;right:10px;background:var(--red);color:#fff;font-size:12px;font-weight:600;padding:2px 8px}
+.item .tx{padding:14px 16px 16px;display:flex;flex-direction:column;gap:2px;flex:1}
+.item h3{font:600 19px/1.35 var(--serif);margin:0}.item .en{font-size:13px;color:var(--muted)}
+.item .p{margin-top:auto;padding-top:10px;font-weight:700;color:var(--red);font-size:17px}.item .p small{font-weight:500;color:var(--muted);font-size:13px;margin-left:4px}
+.dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.dl h3{font:600 20px var(--serif);border-bottom:2px solid var(--ink);padding-bottom:8px;margin:0 0 6px}
+.dl div.r{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}.dl .r span small{display:block;color:var(--muted);font-size:13px}.dl .r b{color:var(--red);white-space:nowrap}
+@media(max-width:700px){.dl{grid-template-columns:1fr;gap:30px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.item h3{font-size:16px}.item .tx{padding:10px 12px 12px}.tabs{top:74px}}
+</style>
+<section class="sec" id="menu">
+  <div class="wrap">
+    <div class="shead"><div><p class="eyebrow">메뉴</p><h2>든든한 한식 한 상</h2></div><p>요리, 고기구이, 치킨, 분식과 면, 식사까지. 가격은 필리핀 페소(₱) 기준입니다.</p></div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <p class="mnote" id="mnote"></p>
+    <div id="grid" role="tabpanel"></div>
+  </div>
+</section>
+
+<style>
+.evt{background:var(--card);border-block:1px solid var(--line)}
+.evt .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding-block:56px}
+.tags{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}.tags span{background:var(--green);color:#f4f1e6;padding:8px 16px;font-weight:600}
+.evt big{display:block;font:700 clamp(40px,6vw,64px)/1 var(--serif);color:var(--red)}
+@media(max-width:800px){.evt .wrap{grid-template-columns:1fr;gap:20px}}
+</style>
+<section class="evt">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">해시태그 이벤트</p>
+      <h2 style="margin-bottom:8px">SNS에 인증하면<br>음료가 한 잔씩</h2>
+      <div class="tags"><span>#보홀 #백년청라</span><span>#bohol #cheungna</span></div>
+      <p style="color:var(--muted);margin:0">해시태그를 넣어 식당이나 음식 사진을 SNS에 올리면, 한 분당 음료 1잔을 드려요. Post a photo with the hashtag and get one free drink per person.</p>
+    </div>
+    <div><big>1인 1잔</big><p class="note" style="margin-top:10px">직원에게 게시물을 보여 주세요.</p></div>
+  </div>
+</section>
+
+<style>
+#space{background:var(--green);color:#f4f1e6}
+#space .eyebrow{color:#e6c9a0}
+.sphead{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:30px}
+.sphead big{font:700 clamp(64px,9vw,110px)/.9 var(--serif);color:#f3c9a8}.sphead big small{font-size:.35em;margin-left:6px;color:#f4f1e6}
+.gal{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:12px;height:clamp(360px,48vw,560px)}
+.gal figure{margin:0;position:relative;overflow:hidden}.gal img{width:100%;height:100%;object-fit:cover}
+.gal figure:first-child{grid-row:span 2}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 14px 10px;font-size:14px;background:linear-gradient(transparent,#000b)}
+.sp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
+.sp div{border-top:1px solid #4d6a5b;padding-top:18px}
+.sp h3{font:600 19px var(--serif);margin-bottom:6px}.sp p{color:#cfd5c9;font-size:15px;margin:0}
+@media(max-width:800px){.sphead,.sp{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;height:auto}.gal figure:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/10}.gal figure{aspect-ratio:1}}
+</style>
+<section class="sec" id="space">
+  <div class="wrap">
+    <div class="sphead">
+      <div><p class="eyebrow">공간</p><h2 style="margin:0">가족 여행도, 단체 모임도<br>한자리에</h2></div>
+      <div><big>60<small>석</small></big><p style="color:#cfd5c9;margin:8px 0 0">넓은 홀에 긴 테이블을 이어 붙여 최대 60명까지 함께 앉을 수 있어요.</p></div>
+    </div>
+    <div class="gal">
+      <figure><img src="img/hall2.jpg" alt="원목 테이블이 길게 놓인 넓은 홀과 안쪽 주방" loading="lazy"><figcaption>탁 트인 홀과 오픈 주방</figcaption></figure>
+      <figure><img src="img/hall1.jpg" alt="여러 줄로 놓인 원목 테이블과 검은 의자" loading="lazy"><figcaption>단체석으로 이어 쓰는 긴 테이블</figcaption></figure>
+      <figure><img src="img/front.jpg" alt="백년청라 입구와 메뉴 사진이 붙은 유리창" loading="lazy"><figcaption>밝은 입구</figcaption></figure>
+    </div>
+    <div class="sp">
+      <div><h3>단체 연회 최대 60석</h3><p>워크숍, 동호회, 투어 그룹도 한 공간에서 식사할 수 있게 테이블을 길게 이어 드립니다.</p></div>
+      <div><h3>아이와 함께</h3><p>아기 의자를 준비해 두었어요. 맵지 않은 계란말이, 감자튀김, 후라이드치킨도 있어요.</p></div>
+      <div><h3>예약 · 배달</h3><p>단체 방문은 미리 예약해 주시면 자리와 메뉴를 준비해 둡니다. 배달도 문의해 주세요.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.vis{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.way{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:22px 0}
+.way figure{margin:0}.way img{width:100%;aspect-ratio:4/3;object-fit:cover}.way figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.info{border-top:1px solid var(--line);margin:0}.info div{display:grid;grid-template-columns:6.5em 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.info dt{color:var(--muted)}.info dd{margin:0;font-weight:550}
+form{background:var(--card);border:1px solid var(--line);padding:28px;display:grid;gap:14px;position:sticky;top:96px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:550}
+input,select,textarea{font-size:16px;padding:11px 12px;min-height:46px;border:1px solid var(--line);background:var(--paper);border-radius:0;width:100%}
+textarea{min-height:90px;resize:vertical}
+.out{display:none;background:var(--paper);border:1px dashed var(--red);padding:16px;white-space:pre-wrap;font-size:15px}.out.on{display:block}
+.ghost{background:none;border:1px solid var(--ink);color:var(--ink);min-height:44px;padding:8px 18px;margin-top:10px}
+@media(max-width:860px){.vis{grid-template-columns:1fr}.row{grid-template-columns:1fr}form{position:static}}
+</style>
+<section class="sec" id="visit">
+  <div class="wrap vis">
+    <div>
+      <p class="eyebrow">오시는 길</p>
+      <h2>큰길의 간판을 보고<br>골목 안으로 30m</h2>
+      <p style="color:var(--muted)">도로변의 백년청라 간판과 ‘30M’ 안내판을 따라 상가 골목으로 들어오면, 안쪽에 KOREAN RESTO 간판이 보입니다.</p>
+      <div class="way">
+        <figure><img src="img/sign.jpg" alt="도로변에 서 있는 백년청라 간판과 30M 안내 현수막" loading="lazy"><figcaption>① 도로변 간판</figcaption></figure>
+        <figure><img src="img/street.jpg" alt="간판 옆으로 이어지는 상가 골목" loading="lazy"><figcaption>② 골목 안으로 30m</figcaption></figure>
+        <figure><img src="img/night.jpg" alt="KOREAN RESTO 간판과 OPEN 네온사인이 켜진 입구" loading="lazy"><figcaption>③ KOREAN RESTO 간판</figcaption></figure>
+        <figure><img src="img/front.jpg" alt="유리문 너머로 보이는 매장 안" loading="lazy"><figcaption>④ 백년청라 입구</figcaption></figure>
+      </div>
+      <dl class="info">
+        <div><dt>주소</dt><dd>Panglao, Bohol, Philippines</dd></div>
+        <div><dt>영업시간</dt><dd>영업시간 입력</dd></div>
+        <div><dt>전화</dt><dd>전화번호 입력</dd></div>
+        <div><dt>카카오톡</dt><dd>카카오톡 ID 입력</dd></div>
+      </dl>
+      <p class="note" style="margin-top:12px">상세 주소, 영업시간, 연락처는 실제 정보로 채워 주세요.</p>
+    </div>
+    <div id="reserve">
+      <form id="f">
+        <h3 style="font:600 22px var(--serif);margin:0">예약 문의</h3>
+        <div class="row"><label>성함<input id="nm" required placeholder="홍길동"></label><label>인원<select id="ppl"><option>2명</option><option>3–4명</option><option selected>5–10명</option><option>11–30명</option><option>31–60명 (단체)</option></select></label></div>
+        <div class="row"><label>날짜<input id="dt" type="date" required></label><label>시간<input id="tm" type="time" value="18:30" required></label></div>
+        <label>방문 방법<select id="way"><option>매장 식사</option><option>배달</option><option>포장</option></select></label>
+        <label>미터갈치조림 사전 주문<select id="gc"><option>주문 안 함</option><option selected>미터갈치조림 1팬</option><option>미터갈치조림 2팬</option><option>미터갈치조림 3팬 이상</option></select></label>
+        <label>요청 사항<textarea id="req" placeholder="아기 의자, 단체 메뉴 구성 등"></textarea></label>
+        <button class="btn" type="submit">문의 내용 만들기</button>
+        <div class="out" id="out"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:#15231b;color:#cfd5c9;padding:48px 0 96px;font-size:14px}
+.ft{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.ft b{font:700 22px var(--serif);color:#f4f1e6;display:block;margin-bottom:6px}
+.mcta{display:none}
+@media(max-width:700px){.mcta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--paper);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:10px}.mcta a{flex:1}}
+</style>
+<footer>
+  <div class="wrap ft">
+    <div><b>백년청라 CHEUNGNA</b>보홀 팡라오에서 만나는 한국의 맛<br>#보홀 #백년청라 #bohol #cheungna</div>
+    <div>단체 최대 60석 · 예약 · 배달<br>Panglao, Bohol · © 2026 백년청라</div>
+  </div>
+</footer>
+<div class="mcta"><a class="btn" href="#menu" style="background:none;color:var(--red)">메뉴</a><a class="btn" href="#reserve">예약 문의</a></div>
+
+<script>
+{
+const P=(c,n,e,p,u,b)=>({c,n,e,p,u,b});
+const tabs=[
+ {k:'요리',note:'A-1 미터갈치조림은 큰 팬(Big pan) 기준입니다. 김치찜 두부 추가 +₱100.',items:[
+  P('a1','미터갈치조림','Meter Galchi',2500,'big pan','대표'),P('a2','갈치조림','Galchi-jolim',800,'pan'),P('a3','갈치구이','Galchi-gu-e',400,'plate'),P('a4','얼큰닭볶음탕','Dak-bokkeum-tang',1300,'pan'),P('a5','편육','Pyeonyuk',700,'plate'),P('a6','김치찜','Kimchi-jjim',1300,'pot'),P('a7','김치전골','Kimchi jeon-gol',1200,'pot'),P('a8','두부김치','Dubu Kimchi',600,'plate'),P('a9','두부조림','Dubu jolim',600,'pan'),P('a10','부대찌개','Budae-jjigae',1300,'pan'),P('a11','문어숙회','Sook-hae',700,'plate'),P('a12','문어튀김','Mun-uh tigim',600,'plate'),P('a13','고구마튀김','Goguma-chip',300,'plate')]},
+ {k:'고기구이',note:'B-1 ~ B-8은 최소 2인분부터 주문 가능합니다. 김치찌개, 김치말이국수, 냉면과 함께 드시면 더 맛있어요.',items:[
+  P('b1','우삼겹','Woo-samgyeup',500,'인분'),P('b2','1인치 오겹살','1-inch Samgyeupsal',400,'인분'),P('b3','대패삼겹살','Daepae Samgyeopsal',350,'인분','BEST'),P('b4','항정살','Hangjeung',400,'인분'),P('b5','갈매기살','Galmegi',400,'인분'),P('b6','바베큐 폭립','BBQ Pork Ribs',1200,'인분'),P('b7','목살','Moksal',400,'인분'),P('b8','대패목살','Daepae Moksal',350,'인분'),P('b9','돼지모듬구이','Pork Mo-deum',1300,'plate'),P('b10','고추장돼지불고기','Gochujang-bulgogi',800,'pan'),P('b11','간장돼지불고기','Ganjang-bulgogi',800,'pan')]},
+ {k:'치킨',note:'모든 치킨은 윙봉 또는 닭다리로 변경 가능(+₱100). 닭발·똥집튀김은 모든 양념 가능(+₱50). 소스 추가(양념맛/매운맛) ₱100.',items:[
+  P('e1','후라이드치킨','Fried chicken',700,'plate'),P('e2','양념치킨','Yang-nyeom chicken',800,'plate'),P('e3','간장치킨','Ganjang chicken',800,'plate'),P('e4','마늘치킨','Maneul chicken',800,'plate'),P('e5','깐풍치킨','Kan-pung chicken',800,'plate'),P('e6','깔라만시치킨','Calamansi chicken',800,'plate'),P('e7','고추치킨','Gochu chicken',800,'plate'),P('e8','똥집튀김','Ddong-gyp',600,'plate'),P('eh1','폭립튀김','Fried Pork Ribs',900,'plate')]},
+ {k:'전·분식',note:'',items:[
+  P('c1','즉석떡볶이','Tteokbokki',600,'pan'),P('c2','김치전','Kimchi-jeon',500,'plate'),P('c3','파전','Pa-jeon',500,'plate'),P('c4','두부전','Dubu-jeon',500,'plate'),P('c5','계란말이','Gaelan-mari',500,'plate'),P('c6','감자튀김','Gamja-chip',300,'plate')]},
+ {k:'면',note:'',items:[
+  P('c7','바지락칼국수','Kalguksu',400,'그릇'),P('c8','김치말이국수','Kimchimari-kuksu',400,'그릇'),P('c9','물냉면','Mul-naengmyeon',400,'그릇'),P('c10','해물라면','Hemul Ramen',400,'pan'),P('c11','짬뽕라면','Jjamppong Ramen',300,'pan'),P('c12','라면','Ramen',200,'pan')]},
+ {k:'식사',note:'찌개·국은 밥과 함께 나갑니다. 공기밥 추가 ₱50.',items:[
+  P('d1','김치찌개','Kimchi-jjigae',400,'인분'),P('d2','해물된장찌개','Hemul Doenjang-jjigae',450,'인분'),P('d3','차돌된장찌개','Chadol Doenjang-jjigae',500,'인분'),P('d4','순두부찌개','Sundubu-jjigae',450,'인분'),P('d5','콩비지찌개','Kongbiji-jjigae',400,'인분'),P('d6','돼지국밥','Dwaeji-gukbap',450,'인분'),P('d7','미역국','Miyeok-guk',400,'인분'),P('d8','김치볶음밥','Kimchi-bokkeumbap',400,'인분'),P('d9','햄야채볶음밥','Ham-bokkeumbap',400,'인분'),P('d10','돼지불고기덮밥','Bulgogi-deopbap',400,'인분'),P('d11','제육덮밥','Jeyuk-deopbap',400,'인분'),P('d12','짜계치','Jja-gye-chi',350,'pan')]},
+ {k:'음료',note:'SNS 해시태그 인증 시 1인 1잔 음료를 드려요.',drinks:[
+  ['주류 · 음료',[['소주','Soju',300],['산미구엘 필센','San Miguel Pilsen',120],['산미구엘 라이트/사과/레몬','Light / Apple / Lemon',120],['콜라/사이다/환타','Coke / Sprite / Fanta',100],['생수','Water',50]]],
+  ['쉐이크 · 과일',[['망고쉐이크','Mango Shake',150],['그린망고쉐이크','Green Mango Shake',150],['수박쉐이크','Watermelon Shake',150],['파인애플쉐이크','Pineapple Shake',150],['파인애플 샤베트','Pineapple Sherbet',200],['생망고 (1kg)','Fresh cut mango',300],['황도','Canned peach',300]]]]}
+];
+const won=n=>'₱'+n.toLocaleString('en-US');
+const tb=document.getElementById('tabs'),grid=document.getElementById('grid'),mn=document.getElementById('mnote');
+tb.innerHTML=tabs.map((t,i)=>`<button role="tab" data-i="${i}">${t.k}</button>`).join('');
+const show=i=>{
+ const t=tabs[i];
+ tb.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.i==i));
+ mn.textContent=t.note||'';
+ grid.className=t.drinks?'dl':'grid';
+ grid.innerHTML=t.drinks?t.drinks.map(([h,rs])=>`<div><h3>${h}</h3>${rs.map(([n,e,p])=>`<div class="r"><span>${n}<small>${e}</small></span><b>${won(p)}</b></div>`).join('')}</div>`).join('')
+ :t.items.map(m=>`<article class="item"><div class="ph"><img src="img/${m.c}.jpg" alt="${m.n}" loading="lazy"><span class="code">${m.c.toUpperCase().replace(/^([A-Z]+)/,'$1-')}</span>${m.b?`<span class="best">${m.b}</span>`:''}</div><div class="tx"><h3>${m.n}</h3><span class="en">${m.e}</span><span class="p">${won(m.p)}<small>/ ${m.u}</small></span></div></article>`).join('');
+ try{localStorage.setItem('bn-tab2',i)}catch(e){}
+};
+tb.addEventListener('click',e=>{const b=e.target.closest('button');if(b){show(+b.dataset.i);b.scrollIntoView({block:'nearest',inline:'center'})}});
+tb.addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const bs=[...tb.children],i=bs.indexOf(document.activeElement),n=bs[(i+(e.key==='ArrowRight'?1:-1)+bs.length)%bs.length];n.focus();show(+n.dataset.i)});
+let s=0;try{s=+(localStorage.getItem('bn-tab2')||0)}catch(e){}
+show(tabs[s]?s:0);
+
+const wall=document.getElementById('wall'),lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+wall.innerHTML=['p1','p2','p3','p7','p8','p4','p5','p6','p9','p10','p11','p12'].map(n=>`<button data-src="img/v/${n}.jpg" aria-label="방문 사진 크게 보기"><img src="img/v/${n}.jpg" alt="백년청라를 찾은 손님과 사장님 기념사진" loading="lazy"></button>`).join('');
+const step=d=>wall.scrollBy({left:d*wall.clientWidth*.8,behavior:'smooth'});
+document.getElementById('wl').onclick=()=>step(-1);document.getElementById('wr').onclick=()=>step(1);
+wall.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+const open=s=>{lbi.src=s;lb.classList.add('on');lb.querySelector('button').focus()};
+document.getElementById('pick').addEventListener('click',e=>{const t=e.target.closest('[data-src]');if(t)open(t.dataset.src)});
+lb.addEventListener('click',e=>{if(e.target!==lbi)lb.classList.remove('on')});
+addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+
+const nav=document.getElementById('nav'),bg=document.getElementById('burger');
+bg.addEventListener('click',()=>{const o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');bg.setAttribute('aria-expanded',false)}});
+
+const d=new Date(),pad=n=>String(n).padStart(2,'0');
+document.getElementById('dt').min=`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const out=document.getElementById('out');
+document.getElementById('f').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const txt=`[백년청라 예약 문의]\n성함: ${v('nm')}\n인원: ${v('ppl')}\n일시: ${v('dt')} ${v('tm')}\n방문 방법: ${v('way')}\n미터갈치조림: ${v('gc')}\n요청 사항: ${v('req')||'없음'}`;
+ out.textContent=txt+'\n\n위 내용을 복사해 카카오톡이나 문자로 보내 주세요.';
+ const c=document.createElement('button');c.type='button';c.className='ghost';c.textContent='문의 내용 복사';
+ c.onclick=()=>navigator.clipboard.writeText(txt).then(()=>c.textContent='복사했어요',()=>c.textContent='길게 눌러 직접 복사해 주세요');
+ out.append(document.createElement('br'),c);out.classList.add('on');
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
